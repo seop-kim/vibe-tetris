@@ -1,0 +1,2 @@
+include 'backend'
+rootProject.name = 'tetris-project'

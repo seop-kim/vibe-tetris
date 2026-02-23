@@ -1,0 +1,9 @@
+{
+  "name": "tetris-project",
+  "version": "1.0.0",
+  "scripts": {
+    "frontend": "cd frontend && npm start",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend": "cd backend && ./gradlew bootRun"
+  }
+}
